@@ -16,7 +16,7 @@ CST1510 — Software Development Project | Coursework 2
 ---
 ## Video Demonstration
 
-[Watch my Earthquake Dashboard demonstration](sha256:c8e2018c6c6cedcd4e8043ccf5882d707609cb806257e2b8d13d2072e1f92f36)
+[Watch my Earthquake Dashboard demonstration]([sha256:c8e2018c6c6cedcd4e8043ccf5882d707609cb806257e2b8d13d2072e1f92f36](https://github.com/mponeoth/CST1510_CW2/releases/download/v1.0/Muhammet_Kuruoglu_CST1510_CW2_Video.mp4.mov))
 
 
 ## About
